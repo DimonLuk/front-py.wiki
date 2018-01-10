@@ -18,5 +18,5 @@ INVALID_INSERTION_MESSAGE - used to show message if user tries to call addElemen
 * InvalidInsertion - use it in pair with INVALID_INSERTION_MESSAGE
 * EmptyWebPage - If user hasn't added any elements to the WebPage object (no calls of method addElements)
 * UnlinkedElementsError - shows that trigger and target pair (target can be trigger and it can be more then one target) are not linked
-* MissingParametrError - if some required parameter has been missed during creating of _<Name>Element from elements module
+* MissingParametrError - if some required parameter has been missed during creating of _'Name'Element from elements module
 * UnsupportedFeature - shows if user tries to use some feature that can be realised later
