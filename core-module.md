@@ -1,4 +1,4 @@
-This is documentation of all objects and functions that can be found in core.py file that is in the core package.
+This is the documentation of all objects and functions that can be found in core.py file that is in the core package.
 
 ***
 
