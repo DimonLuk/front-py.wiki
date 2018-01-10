@@ -8,5 +8,9 @@ Sample that has been created with current 0.0.1 pre-alpha version you can find [
 This wiki is useful for people who are interested in [developing](https://github.com/DimonLuk/front-py/wiki/Developer's-very-quick-guide) or testing this framework. If you want to use it, please, read [README.md file](https://github.com/DimonLuk/front-py/blob/master/README.md) in the repository
 
 ### You can help this project
-And I'm not about donations. The best help is your pull requests and help in developing and testing of the framework, but of course you can give some help to author and to project through donation to:
+And I'm not about donations. The best help is your pull requests and help in developing and testing of the framework.
+If you have any ideas you can write to author here:
+* Email: lds4ever2000@gmail.com
+* Telegram: +380968413136
+Of course you can give some help to author and to project through donation to:
 * **PayPal**: 
