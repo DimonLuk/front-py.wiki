@@ -27,4 +27,15 @@ They encode names of the scripts and stylesheets which are used to create web pa
 * **CoreMeta** - python **metaclass** which describes useful functions for inserting, cleaning after inserting, generating names for html objects that will be triggers or targets for the events
 * **WebPage** - describes object that will be used as the template for future page
 * **CoreElement** - it is the template for creating objects that represent html elements
-* **CoreHttpProcess** - it is class that handles http requests from user. Now it can handle only GET requests but it supports patterns for requests like "/page/\<any\>" for example will handle "/page/123", "/page/front-py" and etc.
+* **CoreHttpProcess** - it is class that handles http requests from user. In the current version 0.0.1 (pre-alpha) it can handle only GET requests but it supports patterns for requests like "/page/\<any\>" for example will handle "/page/123", "/page/front-py" and etc.
+* **_request** - is used for incapsulating request that has been to the back-end part of the framework to make it simpler for user to process the request
+
+***
+### Fuctions
+These functions could be incapsulated into some class but to make their use easier for user they are just functions without any classes. Here I've included functions that can't be found as the part of some class
+* **makeName** - creates name from the request string "/page/123" to "_aapage_aa123" to give avaliability to use the request as the name for function that has to handle with the request
+* **serve** - is for creating paths that has to be handled for the server. **It must be used as the decorator** for the user-definded function that creates the response
+* **je3202aea761d3d587dfcfc43c6982565** - loads bootstrap4.css. It's name so difficult to not make the conflict with user functions
+* **j234c8514654bb7ed8a60ea905b6f98f0** - the same but for jquery-3.2.1.min.js
+* **j13b2a30e265e18a6fd0792cc3fd7a09c** - for bootstrap.min.js
+* **j9a9569e9d73f33740eada95275da7f30** - for scripts that are defined by the front-py
