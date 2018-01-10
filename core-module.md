@@ -31,7 +31,7 @@ They encode names of the scripts and stylesheets which are used to create web pa
 * **_request** - is used for incapsulating request that has been to the back-end part of the framework to make it simpler for user to process the request
 
 ***
-### Fuctions
+### Functions
 These functions could be incapsulated into some class but to make their use easier for user they are just functions without any classes. Here I've included functions that can't be found as the part of some class
 * **makeName** - creates name from the request string "/page/123" to "_aapage_aa123" to give avaliability to use the request as the name for function that has to handle with the request
 * **serve** - is for creating paths that has to be handled for the server. **It must be used as the decorator** for the user-definded function that creates the response
