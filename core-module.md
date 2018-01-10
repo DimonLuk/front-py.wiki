@@ -39,3 +39,4 @@ These functions could be incapsulated into some class but to make their use easi
 * **j234c8514654bb7ed8a60ea905b6f98f0** - the same but for jquery-3.2.1.min.js
 * **j13b2a30e265e18a6fd0792cc3fd7a09c** - for bootstrap.min.js
 * **j9a9569e9d73f33740eada95275da7f30** - for scripts that are defined by the front-py
+* **runApp** - it starts the server by the default at "localhost:8000/"
