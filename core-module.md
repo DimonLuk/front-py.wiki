@@ -16,7 +16,7 @@ They encode names of the scripts and stylesheets which are used to create web pa
 
 
 ### Exceptions
-* **InvalidInsertion** - use it in pair with INVALID_INSERTION_MESSAGE
+* **InvalidInsertion** - use it in pair with **INVALID_INSERTION_MESSAGE**
 * **EmptyWebPage** - If user hasn't added any elements to the WebPage object (no calls of method addElements)
 * **UnlinkedElementsError** - shows that trigger and target pair (target can be trigger and it can be more then one target) are not linked
 * **MissingParametrError** - if some required parameter has been missed during creating of _\<Name\>Element from elements module
