@@ -12,6 +12,3 @@ And I'm not about donations. The best help is your pull requests and help in dev
 If you have any ideas you can write to author here:
 * **Email**: lds4ever2000@gmail.com
 * **Telegram**: +380968413136
-
-Of course you can give some help to author and to project through donation to:
-* **PayPal**: 
