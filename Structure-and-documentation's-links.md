@@ -3,7 +3,8 @@ For current version (0.0.1 pre-alpha) framework structure is:
   * articles
   * containers
   * core
-
+    * back_end
+    * front_end
   * defaults
   * footers
   * lists
