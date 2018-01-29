@@ -39,4 +39,12 @@ Adds value to html attribute `class` if the object has it. Arguments: **self**, 
 
 ### _add_attr_value
 
-Adds value to some specific html attribute. Arguments: **self**, **attr**, **value**. **attr** - name of attribute that object already has. **value** - string which will be the value of html attribute
+Adds value to some specific html attribute. Arguments: **self**, **attr**, **value**. **attr** - name of attribute that object already has. **value** - string which will be the value of html attribute.
+
+### _link_elements
+
+Links elements as target for events in browsers. Arguments: **self**, **targets**. **targets** - array of objects from the framework which will act as a targets of the event, object which has called this method also can act as a target.
+
+### _add_script
+
+Adds some javascript to special file which will be sent to browsers. Arguments: **self**, **toDo** - javascript, you can use libraries such libraries: jquery and hljs
