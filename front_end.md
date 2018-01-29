@@ -77,4 +77,4 @@ Changes previous title of the page. Arguments: **self**, **title**. **title** - 
 
 Changes previous background of the page. Arguments: **self**, **background**. **background** - **background** - JSON object with css3 rules to define background of all page, for example `{"background-color":"#abcdef"}`.
 
-Also you can change title and background in this way `page.title = "Another title"` `page.background = {"background-image":"url(/some_url)"}`. To add image just place it into **media** folder of your project that by default has this path: (suppose you're in the folder where app.py is placed) application/static/media.
+Also you can change title and background in this way `page.title = "Another title"` `page.background = {"background-image":"url(image_name.image_format)"}`. To add image just place it into **media** folder of your project that by default has this path: (suppose you're in the folder where app.py is placed) application/static/media.
