@@ -65,7 +65,7 @@ Binds event on object. Arguments: **self**, **toDo**, **targets**, **params**. *
 
 **targets** - are targets for the event(object derived from [Core_element](#core_element)) object that has called this method can be passed as a target too. **params** - special parameters for each case in list
 
-#Page
+# Page
 
 Derived from [Core_element](#core_element) but it's special element, which has additional html code. Constructor's arguments: **self**, **title**, **encoding**, **background**. **title** - title of the page will be displayed at the tab of browser, for example if you pass into this argument "Your title" it will result as `<title>Your title</title>` in html inside `<head></head>`. **encoding** - sets the encoding of the page, default it's utf-8. **background** - JSON object with css3 rules to define background of all page, for example `{"background-color":"#abcdef"}`
 
