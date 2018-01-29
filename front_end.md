@@ -32,3 +32,7 @@ Creates deepcopy of object, put content into copy and return rendered `_template
 ### _add_style
 
 Adds value to html attribute `style` if the object has it. Arguments: **self**, **styles**. **styles** - JSON object with css3 style notation, for example `{"text-align":"center","color":"#ff003b"}`
+
+### _add_class
+
+Adds value to html attribute `class` if the object has it. Arguments: **self**, ***cls**. ***cls** - classnames to be added, for example `some_object._add_class("col-lg-12","MyClass")`
