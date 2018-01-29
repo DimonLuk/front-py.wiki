@@ -7,12 +7,16 @@ Replaces "|||"(replacement expression) with some defined content. Arguments: **s
 
 ### _clean
 
-Cleans all "|||"(replacement expression). Arguments: **self**, **it**,**index**. **it** - object from the framework that is derived from [Core_element](sad). **index** - **index** - shows which "|||"(replacement expression) has to be cleaned.
+Cleans all "|||"(replacement expression). Arguments: **self**, **it**,**index**. **it** - object from the framework that is derived from [Core_element](https://github.com/DimonLuk/front-py/wiki/front_end#core_element). **index** - **index** - shows which "|||"(replacement expression) has to be cleaned.
 
 ### _generate_trigger
 
-Generates classname for html element which will act as the trigger for the event. Arguments: **self** - this method can be found only in object derived from [Core_element](sad).
+Generates classname for html element which will act as the trigger for the event. Arguments: **self** - this method can be found only in object derived from [Core_element](https://github.com/DimonLuk/front-py/wiki/front_end#core_element).
 
 ### _generate_target
 
 Generates classname for html elements which will act as the targets of the event
+
+# Core_element
+
+It's the main class which aim is creating python representation of html elements. Its metaclass is Core_meta.
