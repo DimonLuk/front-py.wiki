@@ -3,7 +3,7 @@ Metaclass which provdes service methods for [Core_element](https://github.com/Di
 
 ### _replace  
 
-Replaces "|||"(replacement expression) with some defined content. Arguments: **self**, **it**, **content**, **index**. **it** - object from the framework that is derived from [Core_element](sad). **content** - content to be inserted. **index** - shows which "|||"(replacement expression) has to be replaced, starts from 0, in [Core_element](sad) indexes are contained in the **_indexes_list** object
+Replaces "|||"(replacement expression) with some defined content. Arguments: **self**, **it**, **content**, **index**. **it** - object from the framework that is derived from [Core_element](https://github.com/DimonLuk/front-py/wiki/front_end#core_element). **content** - content to be inserted. **index** - shows which "|||"(replacement expression) has to be replaced, starts from 0, in [Core_element](https://github.com/DimonLuk/front-py/wiki/front_end#core_element) indexes are contained in the **_indexes_list** object
 
 ### _clean
 
