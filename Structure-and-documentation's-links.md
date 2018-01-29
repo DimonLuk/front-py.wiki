@@ -1,4 +1,4 @@
-For current version (0.0.1 pre-alpha) framework structure is:
+For current version (0.0.1 pre-alpha) framework's structure of packages looks like:
 * front_py
   * articles
   * containers
