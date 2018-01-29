@@ -19,4 +19,4 @@ Generates classname for html elements which will act as the targets of the event
 
 # Core_element
 
-It's the main class which aim is creating python representation of html elements. Its metaclass is Core_meta.
+It's the main class which aim is creating python representation of html elements. Its metaclass is [Core_meta](https://github.com/DimonLuk/front-py/wiki/front_end#core_meta).
