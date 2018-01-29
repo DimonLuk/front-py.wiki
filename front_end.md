@@ -36,3 +36,7 @@ Adds value to html attribute `style` if the object has it. Arguments: **self**, 
 ### _add_class
 
 Adds value to html attribute `class` if the object has it. Arguments: **self**, ***cls**. ***cls** - classnames to be added, for example `some_object._add_class("col-lg-12","MyClass")`
+
+### _add_attr_value
+
+Adds value to some specific html attribute. Arguments: **self**, **attr**, **value**. **attr** - name of attribute that object already has. **value** - string which will be the value of html attribute
