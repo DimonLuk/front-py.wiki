@@ -61,6 +61,6 @@ Adds content to html element if it can be added, content can't be changed after 
 
 Binds event on object. Arguments: **self**, **toDo**, **targets**, **params**. **toDo** - string which describes the action which will be done during the event, now it can be chosen from this list: 
 
-* `"change_color"`. Avaliable params: `{"color":"css3_color"}`
+* `"change_color"`. Avaliable **params**: `{"color":"css3_color"}`
 
 **targets** - are targets for the event(object derived from [Core_element](#core_element)) object that has called this method can be passed as a target too. **params** - special parameters for each case in list
