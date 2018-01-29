@@ -4,7 +4,7 @@ For current version (0.0.1 pre-alpha) framework structure is:
   * containers
   * core
     * back_end
-    * front_end
+    * [fornt_end](https://github.com/DimonLuk/front-py/wiki/front_end)
   * defaults
   * footers
   * lists
