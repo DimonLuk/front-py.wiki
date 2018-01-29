@@ -23,4 +23,4 @@ It's the main class which aim is creating python representation of html elements
 
 ### __str__ 
 
-Creates deepcopy of object renders it with [_render](render)
+Creates deepcopy of object renders it with [_render](#_replace)
