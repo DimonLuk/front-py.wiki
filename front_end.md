@@ -56,3 +56,11 @@ Renders the `_template` field by using [_clean](#_clean) method. Arguments: **se
 ### add_content
 
 Adds content to html element if it can be added, content can't be changed after it has been put to object. Arguments: **self**, ***content**. ***content** - content to be put into object, can be both objects derived from [Core_element](#core_element) and strings.
+
+### on_click
+
+Binds event on object. Arguments: **self**, **toDo**, **targets**, **params**. **toDo** - string which describes the action which will be done during the event, now it can be chosen from this list: 
+
+* `"change_color"`. Avaliable params: `{"color":"css3_color"}`
+
+**targets** - are targets for the event(object derived from [Core_element](#core_element)) object that has called this method can be passed as a target too. **params** - special parameters for each case in list
