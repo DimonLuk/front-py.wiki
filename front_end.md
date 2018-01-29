@@ -23,4 +23,8 @@ It's the main class which aim is creating python representation of html elements
 
 ### \_\_str\_\_ 
 
-Creates deepcopy of object renders it with [_render](#_render) and returns `_template` of object which is html representation of object. Arguments: **self**.
+Creates deepcopy of object, renders it with [_render](#_render) and returns `_template` of object which is html representation of object. Arguments: **self**.
+
+### \_\_call\_\_
+
+Creates deepcopy of object, put content into copy and return rendered `_template`. It's an implementation of wrapping syntax. Arguments: **self**, ***content**. ***content** - content to be placed into the object
