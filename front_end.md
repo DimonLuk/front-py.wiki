@@ -28,3 +28,7 @@ Creates deepcopy of object, renders it with [_render](#_render) and returns `_te
 ### \_\_call\_\_
 
 Creates deepcopy of object, put content into copy and return rendered `_template`. It's an implementation of wrapping syntax. Arguments: **self**, ***content**. ***content** - content to be placed into the object
+
+### _add_style
+
+Adds value to html attribute `style` if the object has it. Arguments: **self**, **styles**. **styles** - JSON object with css3 style notation, for example `{"text-align":"center","color":"#ff003b"}`
