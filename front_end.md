@@ -19,4 +19,8 @@ Generates classname for html elements which will act as the targets of the event
 
 # Core_element
 
-It's the main class which aim is creating python representation of html elements. Its metaclass is [Core_meta](https://github.com/DimonLuk/front-py/wiki/front_end#core_meta). Constructor arguments: **self**, **element**, **is_closing**, **is_add_attrs**, **attributes**. **element** - shows which html element represents current object, but you should pass for example "p", "img" and etc. **is_closing** - shows if the html element has to be closed(for example `<p\></p>`) or not(`<img ...attrs />`). **is_add_attrs** - shows if some attributes has to be placed into html element. **attributes** - array of strings with names of attributes to be added, for example `["style","class","id","myattr"]` to element "p" will result as `<p style="" class="" myattr=""></p>`. If you haven't added attributes when the object has been created you won't be able to add values and attributes later
+It's the main class which aim is creating python representation of html elements. Its metaclass is [Core_meta](#core_meta). Constructor arguments: **self**, **element**, **is_closing**, **is_add_attrs**, **attributes**. **element** - shows which html element represents current object, but you should pass for example "p", "img" and etc. **is_closing** - shows if the html element has to be closed(for example `<p\></p>`) or not(`<img ...attrs />`). **is_add_attrs** - shows if some attributes has to be placed into html element. **attributes** - array of strings with names of attributes to be added, for example `["style","class","id","myattr"]` to element "p" will result as `<p style="" class="" myattr=""></p>`. If you haven't added attributes when the object has been created you won't be able to add values and attributes later
+
+### __str__ 
+
+Creates deepcopy of object renders it with [_render](render)
