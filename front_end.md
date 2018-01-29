@@ -1,5 +1,5 @@
 # Core_meta
-Metaclass which provdes service methods for [Core_element](sad)
+Metaclass which provdes service methods for [Core_element](https://github.com/DimonLuk/front-py/wiki/front_end#core_element)
 
 ### _replace  
 
