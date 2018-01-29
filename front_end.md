@@ -64,3 +64,17 @@ Binds event on object. Arguments: **self**, **toDo**, **targets**, **params**. *
 * `"change_color"`. Avaliable **params**: `{"color":"css3_color"}`
 
 **targets** - are targets for the event(object derived from [Core_element](#core_element)) object that has called this method can be passed as a target too. **params** - special parameters for each case in list
+
+#Page
+
+Derived from [Core_element](#core_element) but it's special element, which has additional html code. Constructor's arguments: **self**, **title**, **encoding**, **background**. **title** - title of the page will be displayed at the tab of browser, for example if you pass into this argument "Your title" it will result as `<title>Your title</title>` in html inside `<head></head>`. **encoding** - sets the encoding of the page, default it's utf-8. **background** - JSON object with css3 rules to define background of all page, for example `{"background-color":"#abcdef"}`
+
+### set_title
+
+Changes previous title of the page. Arguments: **self**, **title**. **title** - title of the page will be displayed at the tab of browser, for example if you pass into this argument "Your title" it will result as `<title>Your title</title>` in html inside `<head></head>`.
+
+### set_background
+
+Changes previous background of the page. Arguments: **self**, **background**. **background** - **background** - JSON object with css3 rules to define background of all page, for example `{"background-color":"#abcdef"}`.
+
+Also you can change title and background in this way `page.title = "Another title"` `page.background = {"background-image":"url(/some_url)"}`. To add image just place it into **media** folder of your project that by default has this path: (suppose you're in the folder where app.py is placed) application/static/media.
