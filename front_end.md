@@ -48,3 +48,11 @@ Links elements as target for events in browsers. Arguments: **self**, **targets*
 ### _add_script
 
 Adds some javascript to special file which will be sent to browsers. Arguments: **self**, **toDo** - javascript, you can use libraries such libraries: jquery and hljs
+
+### _render
+
+Renders the `_template` field by using [_clean](#_clean) method. Arguments: **self**.
+
+### add_content
+
+Adds content to html element if it can be added, content can't be changed after it has been put to object. Arguments: **self**, ***content**. ***content** - content to be put into object, can be both objects derived from [Core_element](#core_element) and strings.
