@@ -1,4 +1,18 @@
 # Core_meta
-Metaclass which privdes service methods for [Core_element](sad)
+Metaclass which provdes service methods for [Core_element](sad)
 
-**_replace** - arguments: **self**, **it**, **content**, **index**. **it** - object from the framework that is derived from [Core_element](sad). **content** - content to be inserted. **index** - shows which "|||" has to be replaced, starts from 0, in [Core_element](sad) indexes are contained in the **_indexes_list** object
+### _replace  
+
+Replaces "|||"(replacement expression) with some defined content. Arguments: **self**, **it**, **content**, **index**. **it** - object from the framework that is derived from [Core_element](sad). **content** - content to be inserted. **index** - shows which "|||"(replacement expression) has to be replaced, starts from 0, in [Core_element](sad) indexes are contained in the **_indexes_list** object
+
+### _clean
+
+Cleans all "|||"(replacement expression). Arguments: **self**, **it**,**index**. **it** - object from the framework that is derived from [Core_element](sad). **index** - **index** - shows which "|||"(replacement expression) has to be cleaned.
+
+### _generate_trigger
+
+Generates classname for html element which will act as the trigger for the event. Arguments: **self** - this method can be found only in object derived from [Core_element](sad).
+
+### _generate_target
+
+Generates classname for html elements which will act as the targets of the event
