@@ -3,7 +3,7 @@ For current version (0.0.1 pre-alpha) framework's structure of packages looks li
   * articles
   * containers
   * core
-    * back_end
+    * [back_end](https://github.com/DimonLuk/front-py/wiki/back_end)
     * [fornt_end](https://github.com/DimonLuk/front-py/wiki/front_end)
   * defaults
   * footers
