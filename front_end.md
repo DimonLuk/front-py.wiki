@@ -186,22 +186,58 @@ Binds event on object.
     object that has called this method can be passed as a target too.
         
 **params: object**
+
     - special parameters for each case in list
 
 # Page
 
-Derived from [Core_element](#core_element) but it's special element, which has additional html code. Constructor's arguments: **self**, **title**, **encoding**, **background**. **title** - title of the page will be displayed at the tab of browser, for example if you pass into this argument "Your title" it will result as `<title>Your title</title>` in html inside `<head></head>`. **encoding** - sets the encoding of the page, default it's utf-8. **background** - JSON object with css3 rules to define background of all page, for example `{"background-color":"#abcdef"}`
+Derived from Core_element but it's special element,
+    which has additional html code.
+    
+**Constructor's arguments: self, title, encoding, background.**
+    
+**title: string**
+    
+    - title of the page will be displayed at the tab of browser,
+        for example if you pass into this argument "Your title" it will
+        result as <title>Your title</title> in html inside <head></head>.
+    
+**encoding: string, default: "utf-8"**
+    
+    - sets the encoding of the page, default it's utf-8.
+
+**background: object**
+    
+    - JSON object with css3 rules to define background
+        of all page, for example {"background-color":"#abcdef"}
 
 ### set_title()
 
-Changes previous title of the page. Arguments: **self**, **title**. **title** - title of the page will be displayed at the tab of browser, for example if you pass into this argument "Your title" it will result as `<title>Your title</title>` in html inside `<head></head>`.
+Changes previous title of the page.
+        
+**Arguments: self, title.**
+        
+**title: string**
+    
+    - title of the page will be displayed at the tab of browser,
+            for example if you pass into this argument "Your title" it will
+            result as <title>Your title</title> in html inside <head></head>.
 
 ### set_background()
 
-Changes previous background of the page. Arguments: **self**, **background**. **background** - JSON object with css3 rules to define background of all page, for example `{"background-color":"#abcdef"}`.
-
-Also you can change title and background in this way `page.title = "Another title"` `page.background = {"background-image":"url(image_name.image_format)"}`. To add image just place it into **media** folder of your project that by default has this path: (suppose you're in the folder where app.py is placed) application/static/media.
+Changes previous background of the page.
+        
+**Arguments: self, background.**
+        
+**background: object**
+    - JSON object with css3 rules to define background of all page,
+            for example {"background-color":"#abcdef"}.
 
 ### add_element()
-
-Adds element to page, elements can be both objects derived from [Core_element](#core_element) and strings. Arguments: **self**, ***content**. ***content** - content to be placed to the page.
+Adds element to page, elements can be both objects derived from Core_element and strings.
+        
+**Arguments: self, \*content.**
+        
+**\*content: objects from the framework**
+    
+    - content to be placed to the page.
