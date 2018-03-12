@@ -120,7 +120,7 @@ Adds value to html attribute class if the object has it.
 
 **Arguments: self, \*cls**
         
-**\*cls: string[]**
+**\*cls: any number of strings**
     
     - classnames to be added,
             for example some_object._add_class("col-lg-12","MyClass")
