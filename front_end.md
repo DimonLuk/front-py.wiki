@@ -127,38 +127,66 @@ Adds value to html attribute class if the object has it.
 
 ### _add_attr_value()
 
-Adds content to html element if it can be added,
-        content can't be changed after it has been put to object.
-        
-Arguments: **self, \*content**
-
-**\*content: any number of strings and objects from framework**
-    
-   - content to be put into object
-
 ### _link_elements()
 
-Links elements as target for events in browsers. Arguments: **self**, **targets**. **targets** - array of objects from the framework which will act as a targets of the event, object which has called this method also can act as a target.
+Links elements as target for events in browsers.
+        
+**Arguments: self, targets.**
+        
+**targets: objects from framework[] array**
+    
+    - array of objects from the framework which will act as a
+            targets of the event, object which has called this method
+            also can act as a target.
 
 ### _add_script()
 
-Adds some javascript to special file which will be sent to browsers. Arguments: **self**, **toDo** - javascript, you can use libraries such libraries: jquery and hljs
+Adds some javascript to special file which will be sent to browsers.
+        
+**Arguments: self, toDo**
+        
+**toDo: string**
+        
+    - javascript, you can use such libraries: jquery and hljs
 
 ### _render()
 
-Renders the `_template` field by using [_clean](#_clean) method. Arguments: **self**.
+**REQUIRED TO CORRECT INTERPRETATION OF HTML**
+        
+Renders the _template field by using _clean method.
+        
+**Arguments: self**
 
 ### add_content()
 
-Adds content to html element if it can be added, content can't be changed after it has been put to object. Arguments: **self**, ***content**. ***content** - content to be put into object, can be both objects derived from [Core_element](#core_element) and strings.
+Adds content to html element if it can be added,
+        content can't be changed after it has been put to object.
+        
+**Arguments: self, \*content.**
+
+**\*content: any number of strings and objects from framework**
+
+    - content to be put into object
 
 ### on_click()
+Binds event on object.
+        
+**Arguments: self, toDo, targets, params.**
+        
+**toDo: string**
+        
+    - describes the action which will be done during the
+    event, now it can be chosen from this list:
+    "change_color" -  Avaliable params: {"color":"css3_color"}
 
-Binds event on object. Arguments: **self**, **toDo**, **targets**, **params**. **toDo** - string which describes the action which will be done during the event, now it can be chosen from this list: 
-
-* `"change_color"`. Avaliable **params**: `{"color":"css3_color"}`
-
-**targets** - are targets for the event(object derived from [Core_element](#core_element)) object that has called this method can be passed as a target too. **params** - special parameters for each case in list
+        
+**targets: objects from framework**
+        
+    - are targets for the event,
+    object that has called this method can be passed as a target too.
+        
+**params: object**
+    - special parameters for each case in list
 
 # Page
 
