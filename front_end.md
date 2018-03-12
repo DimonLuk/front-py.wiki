@@ -55,27 +55,86 @@ Arguments: **self, trigger**
 **Returns: string**
 # Core_element
 
-It's the main class which aim is creating python representation of html elements. Its metaclass is [Core_meta](#core_meta). Constructor arguments: **self**, **element**, **is_closing**, **is_add_attrs**, **attributes**. **element** - shows which html element represents current object, but you should pass for example "p", "img" and etc. **is_closing** - shows if the html element has to be closed(for example `<p\></p>`) or not(`<img ...attrs />`). **is_add_attrs** - shows if some attributes has to be placed into html element. **attributes** - array of strings with names of attributes to be added, for example `["style","class","id","myattr"]` to element "p" will result as `<p style="" class="" myattr=""></p>`. If you haven't added attributes when the object has been created you won't be able to add values and attributes later
+It's the main class which aim is creating python
+    representation of html elements.
+    Its metaclass is Core_meta.
+    Constructor arguments: **self, element, is_closing,
+    is_add_attrs, attributes**
+    
+**element: string, default: ""**
+
+    - shows which html element represents current object,
+        but you should pass for example "p", "img" and etc.
+**is_closing: boolean, default: True**
+
+    - shows if the html element has to be
+        closed(for example <p\></p>) or not(<img ...attrs />).
+
+**is_add_attrs: boolean, default: True**
+
+    - shows if some attributes has to be placed into html element.
+**attributes: string[]**
+
+    - array of strings with names of attributes to be added,
+        for example ["style","class","id","myattr"]
+        to element "p" will result as <p style="" class="" myattr=""></p>.
+        If you haven't added attributes when the object has been created
+        you won't be able to add values and attributes later
 
 ### \_\_str\_\_() 
+Creates deepcopy of object, renders it with _render and
+        returns _template of object which is html representation of object.
+        
+Arguments: **self**
 
-Creates deepcopy of object, renders it with [_render](#_render) and returns `_template` of object which is html representation of object. Arguments: **self**.
+**Returns: string**
 
 ### \_\_call\_\_()
 
-Creates deepcopy of object, put content into copy and return rendered `_template`. It's an implementation of wrapping syntax. Arguments: **self**, ***content**. ***content** - content to be placed into the object
+Creates deepcopy of object, put content into copy and return rendered _template.
+        It's an implementation of wrapping syntax.
+        
+Arguments: **self, \*content**
+        
+**\*content: any number of strings and object that
+        are derived from Core_element**
+
+    - content to be placed into the object
+      
+**Returns: string**
 
 ### _add_style()
 
-Adds value to html attribute `style` if the object has it. Arguments: **self**, **styles**. **styles** - JSON object with css3 style notation, for example `{"text-align":"center","color":"#ff003b"}`
+Adds value to html attribute style if the object has it.
+        
+Arguments: self, styles.
+        
+**styles: object (see example)**
+    
+    - JSON object with css3 style notation,
+            for example {"text-align":"center","color":"#ff003b"}
 
 ### _add_class()
 
-Adds value to html attribute `class` if the object has it. Arguments: **self**, ***cls**. ***cls** - classnames to be added, for example `some_object._add_class("col-lg-12","MyClass")`
+Adds value to html attribute class if the object has it.
+
+**Arguments: self, \*cls**
+        
+**\*cls: string[]**
+    
+    - classnames to be added,
+            for example some_object._add_class("col-lg-12","MyClass")
 
 ### _add_attr_value()
 
-Adds value to some specific html attribute. Arguments: **self**, **attr**, **value**. **attr** - name of attribute that object already has. **value** - string which will be the value of html attribute.
+Adds content to html element if it can be added,
+        content can't be changed after it has been put to object.
+        
+Arguments: **self, \*content**
+
+**\*content: any number of strings and objects from framework**
+    
+   - content to be put into object
 
 ### _link_elements()
 
