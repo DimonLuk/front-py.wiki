@@ -7,7 +7,7 @@ Replaces "|||"(replacement expression) with some defined content.
     
 Arguments: **self**, **it**, **content**, **index**
     
-**it: object that derived from Core_element**
+**it: object that derived from [Core_element](#core_element)**
 
     - determines element which _template has to be changed
     
@@ -18,7 +18,7 @@ Arguments: **self**, **it**, **content**, **index**
 **index: int**
 
     - shows which "|||"(replacement expression) has to be replaced,
-        starts from 0, in Core_element indexes are contained in
+        starts from 0, in [Core_element](#core_element) indexes are contained in
         the _indexes_list object
 
 ### _clean()
@@ -57,7 +57,7 @@ Arguments: **self, trigger**
 
 It's the main class which aim is creating python
     representation of html elements.
-    Its metaclass is Core_meta.
+    Its metaclass is [Core_meta](#core_meta).
     Constructor arguments: **self, element, is_closing,
     is_add_attrs, attributes**
     
@@ -68,7 +68,7 @@ It's the main class which aim is creating python
 **is_closing: boolean, default: True**
 
     - shows if the html element has to be
-        closed(for example <p\></p>) or not(<img ...attrs />).
+        closed(for example `<p></p>`) or not(`<img ...attrs />`).
 
 **is_add_attrs: boolean, default: True**
 
@@ -77,7 +77,7 @@ It's the main class which aim is creating python
 
     - array of strings with names of attributes to be added,
         for example ["style","class","id","myattr"]
-        to element "p" will result as <p style="" class="" myattr=""></p>.
+        to element "p" will result as `<p style="" class="" myattr=""></p>`.
         If you haven't added attributes when the object has been created
         you won't be able to add values and attributes later
 
@@ -91,7 +91,7 @@ Arguments: **self**
 
 ### \_\_call\_\_()
 
-Creates deepcopy of object, put content into copy and return rendered _template.
+Creates deepcopy of object, put content into copy and return rendered `_template`
         It's an implementation of wrapping syntax.
         
 Arguments: **self, \*content**
@@ -153,7 +153,7 @@ Adds some javascript to special file which will be sent to browsers.
 
 **REQUIRED TO CORRECT INTERPRETATION OF HTML**
         
-Renders the _template field by using _clean method.
+Renders the `_template` field by using [_clean](#_clean) method.
         
 **Arguments: self**
 
@@ -230,11 +230,12 @@ Changes previous background of the page.
 **Arguments: self, background.**
         
 **background: object**
+    
     - JSON object with css3 rules to define background of all page,
             for example {"background-color":"#abcdef"}.
 
 ### add_element()
-Adds element to page, elements can be both objects derived from Core_element and strings.
+Adds element to page, elements can be both objects derived from [Core_element](#core_element).
         
 **Arguments: self, \*content.**
         
