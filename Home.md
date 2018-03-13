@@ -7,6 +7,20 @@ Sample that has been created with current 0.0.1 pre-alpha version you can find [
 
 This wiki is useful for people who are interested in [developing](https://github.com/DimonLuk/front-py/wiki/Developer's-very-quick-guide) or testing this framework. If you want to use it, please, read [README.md file](https://github.com/DimonLuk/front-py/blob/master/README.md) in the repository
 
+## Documentation notes:
+
+All function and methods that return anything are marked at the end of the description like this:
+
+**Returns: type**
+
+If for some argument(variable) it's defined some default value it looks like
+
+**argument_name: argument_type, default: some_value**
+
+and it means that such element has this value and you're able to pass nothing to it, if it isn't written any default, than you must pass some value and its declaration looks like:
+
+**argument_name: argument_type** 
+
 ### You can help this project
 And I'm not about donations. The best help is your pull requests and help in developing and testing of the framework.
 If you have any ideas you can write to author here:
