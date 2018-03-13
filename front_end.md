@@ -1,5 +1,5 @@
 # Core_meta
-Metaclass which provdes service methods for [Core_element](#core_element)
+Metaclass which provides service methods for [Core_element](#core_element)
 
 ### _replace()  
 
