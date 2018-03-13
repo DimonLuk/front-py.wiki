@@ -5,7 +5,7 @@ because to author's opinion there are a lot of frameworks that has to make devel
 ## Front-py is about using one language and one simple architecture for developing both front and back-end of modern,complicated websites.
 Sample that has been created with current 0.0.1 pre-alpha version you can find [here](https://github.com/DimonLuk/front-py/blob/master/sample.py)
 
-This wiki is useful for people who are interested in [developing](http://front-py.ga/developerGuide) or testing this framework. If you want to use it, please, read [README.md file](http://front-py.ga/userGuide) in the repository
+This wiki is useful for people who are interested in [developing](http://front-py.ga/developerGuide) or testing this framework. If you want to use it, please, read [this](http://front-py.ga/userGuide).
 
 ## Documentation notes:
 
