@@ -1,6 +1,6 @@
 # Welcome to front-py wiki!
 This is modern, user-friendly and free framework for developing both front and back-end of websites using only python 3.x. 
-## This project has been created to simplify web-developing 
+## This project is all about simplifying web-developing 
 because to author's opinion there are a lot of frameworks that has to make developing simpler but contrary their aims they make it much more difficult because you have to download and install a lot of things then link them together and to remember a lot of directories and subdirectories where parts of your website are stored, furthermore you have to use different languages and this is not how things should be in 2018, but
 ## Front-py is about using one language and one simple architecture for developing both front and back-end of modern,complicated websites.
 Sample that has been created with current 0.0.1 pre-alpha version you can find [here](asdasd)
